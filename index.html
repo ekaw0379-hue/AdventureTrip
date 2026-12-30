@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Adventure Trip - Jelajahi keindahan alam Indonesia."
+    />
+    <title>Adventure Trip | Explore The Nature</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="logo">Adventure Trip</a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="subtitle">DISCOVER THE BEAUTY OF NATURE</span>
+
+        <h1>Explore The<br />Beauty Of Mountains and Nature</h1>
+
+        <p>
+          Temukan pesona pegunungan Indonesia, nikmati pemandangan alam, dan
+          kenali keindahan setiap perjalanan.
+        </p>
+
+        <a href="#destinations" class="main-button"> Explore Destinations → </a>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="destinations section" id="destinations">
+      <div class="section-heading">
+        <span>OUR DESTINATIONS</span>
+        <h2>Popular Mountain Destinations</h2>
+        <p>Kenali keindahan berbagai alam dan pegunungan di Indonesia.</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari tempat ..." />
+        <button id="searchButton">Search</button>
+      </div>
+
+      <div class="destination-container" id="destinationContainer">
+        <article class="destination-card">
+          <img
+            src="img/nindy-rahmadani-uktyDpxvKSg-unsplash.jpg"
+            alt="Pemandangan alam pegunungan"
+          />
+          <div class="card-content">
+            <span>JAWA TIMUR</span>
+            <h3>Gunung Bromo</h3>
+            <p>
+              Nikmati panorama lautan pasir, perbukitan, dan pemandangan
+              matahari terbit.
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            src="img/nofi-sofyan-hadi-2wcfY2qeFFE-unsplash.jpg"
+            alt="Pemandangan danau"
+          />
+          <div class="card-content">
+            <span>JAWA TIMUR</span>
+            <h3>Ranu Kumbolo</h3>
+            <p>
+              Dikenal dengan air danau yang jernih, suasana sejuk, dan
+              pemandangan alam yang menyenangkan.
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            src="img/WhatsApp Image 2026-12-30 at 13.49.24.jpeg"
+            alt="Pegunungan"
+          />
+          <div class="card-content">
+            <span>JAWA TENGAH</span>
+            <h3>Gunung Merbabu</h3>
+            <p>
+              Gunung ini menawarkan pemandangan hamparan padang rumput, lautan
+              awan, serta keindahan matahari terbit yang membuat pengalaman
+              berkunjung semakin berkesan.
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            src="img/fahrul-razi-OYDPdqZdJY4-unsplash.jpg"
+            alt="Pemandangan danau dan gunung"
+          />
+          <div class="card-content">
+            <span>LOMBOK</span>
+            <h3>Gunung Rinjani</h3>
+            <p>
+              Gunung nomor 1 di indonesia yang sangat indah dengan keindahan
+              alamnya dan danau sagara anak.
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            src="img/lukman-alip-8xa_8bgM4w4-unsplash.jpg"
+            alt="Pemandangan danau pegunungan"
+          />
+          <div class="card-content">
+            <span>JAWA BARAT</span>
+            <h3>Gunung Papandayan</h3>
+            <p>
+              Memiliki panorama alam yang indah dengan kawah, hutan mati, serta
+              padang edelweis yang menarik.
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <img
+            src="img/khamkeo-M8drGBgFNZE-unsplash.jpg"
+            alt="Hutan pegunungan"
+          />
+          <div class="card-content">
+            <span>JAWA TIMUR</span>
+            <h3>Kawah Ijen</h3>
+            <p>
+              Dikenal dengan danau kawah berwarna biru kehijauan dan fenomena
+              api biru(blue fire).
+            </p>
+            <a href="#about">Pelajari Destinasi →</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">Destinasi tidak ditemukan.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about-image">
+        <img
+          src="img/ahmad-syarif-maulana-mdJ_rnESV6g-unsplash.jpg"
+          alt="Keindahan pegunungan"
+        />
+      </div>
+
+      <div class="about-content">
+        <span>ABOUT ADVENTURE TRIP</span>
+        <h2>Discover Nature, Enjoy The Journey</h2>
+
+        <p>
+          Adventure Trip hadir sebagai teman perjalanan bagi para pecinta alam
+          yang ingin menjelajahi keindahan pegunungan Indonesia. Temukan
+          berbagai destinasi menakjubkan, mulai dari gunung yang megah hingga
+          danau yang mempesona.
+        </p>
+
+        <p>
+          Melalui website ini, kami mengajak Anda mengenal pesona alam
+          Indonesia, menikmati pengalaman petualangan yang berkesan, serta
+          menemukan keindahan budaya lokal di setiap perjalanan.
+        </p>
+        <a href="#gallery" class="main-button"> View Gallery → </a>
+      </div>
+    </section>
+
+    <!-- INFORMATION -->
+    <section class="information section">
+      <div class="section-heading">
+        <span>TRAVEL INFORMATION</span>
+        <h2>Explore Responsibly</h2>
+        <p>
+          Sebelum memulai petualangan, pastikan Anda mempersiapkan perjalanan
+          dengan baik. Kenali kondisi alam, jaga kelestarian lingkungan, dan
+          utamakan keselamatan agar setiap perjalanan menjadi pengalaman yang
+          menyenangkan dan berkesan.
+        </p>
+      </div>
+
+      <div class="info-container">
+        <div class="info-card">
+          <div class="info-icon">🌤️</div>
+          <h3>Weather Information</h3>
+          <p>
+            Pastikan untuk selalu memeriksa prakiraan cuaca sebelum melakukan
+            perjalanan. Persiapkan perlengkapan yang sesuai dan pilih waktu
+            kunjungan yang aman agar petualangan berjalan lancar.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🌱</div>
+          <h3>Protect Nature</h3>
+          <p>
+            Mari menjadi wisatawan yang peduli lingkungan dengan menjaga
+            kebersihan, tidak membuang sampah sembarangan, serta menghormati
+            alam agar keindahannya tetap terjaga untuk generasi mendatang.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">🛡️</div>
+          <h3>Safety First</h3>
+          <p>
+            Keselamatan adalah hal utama dalam setiap petualangan. Patuhi aturan
+            kawasan wisata, gunakan perlengkapan yang sesuai, dan ikuti arahan
+            petugas demi perjalanan yang aman dan nyaman.
+          </p>
+        </div>
+      </div>
+      <div class="quote-container">
+        <p class="quote">
+          "Jelajahi Keindahan Alam, Jaga Kelestariannya, dan Ciptakan
+          Petualangan yang Tak Terlupakan!" 🌿
+        </p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading">
+        <span>OUR GALLERY</span>
+        <h2>Beautiful Mountain Views</h2>
+        <p>Kumpulan keindahan alam pegunungan.</p>
+      </div>
+
+      <div class="gallery-container">
+        <img src="img/bluefire.jpeg" alt="Alam" />
+        <img src="img/sabana bromo.jpeg" alt="Pemandangan alam" />
+        <img src="img/hutan mati.jpeg" alt="Hutan" />
+        <img src="img/rinjani.jpeg" alt="Gunung" />
+        <img
+          src="img/WhatsApp Image 2026-12-30 at 13.49.24 (1).jpeg"
+          alt="Gunung"
+        />
+        <img
+          src="img/WhatsApp Image 2026-12-30 at 13.55.01 (1).jpeg"
+          alt="Gunung"
+        />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <h2>Let's Explore Nature!</h2>
+
+      <p>
+        Temukan inspirasi destinasi dan kenali keindahan alam Indonesia bersama
+        Adventure Trip.
+      </p>
+      <p>
+        Tertarik untuk berpetualang bersama kami? Hubungi WhatsApp:
+        087788992002.
+      </p>
+
+      <a href="#destinations" class="main-button"> Explore Destinations </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <h2>Adventure Trip</h2>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+
+      <p class="copyright">Create by ekawulan.|©, 2026.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
